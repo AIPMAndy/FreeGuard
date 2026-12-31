@@ -1,0 +1,23 @@
+# FreeGuard
+
+Manual security checks only. No device access. Chapters in Chinese.
+
+- [English quick start](https://aipmandy.github.io/FreeGuard/en.html)
+- [中文手册](https://aipmandy.github.io/FreeGuard/guide.md)
+- [Guide JSON](https://aipmandy.github.io/FreeGuard/guides.json)
+- [Advisories](https://aipmandy.github.io/FreeGuard/news.json)
+- [RSS](https://aipmandy.github.io/FreeGuard/feed.xml)
+- [Read-only capability](https://aipmandy.github.io/FreeGuard/capability.json)
+- [大学生 / 留学生](https://aipmandy.github.io/FreeGuard/student.html)
+- [工作五年内](https://aipmandy.github.io/FreeGuard/early.html)
+- [高管 / 管理者](https://aipmandy.github.io/FreeGuard/lead.html)
+- [一人公司 / 中小企业](https://aipmandy.github.io/FreeGuard/smb.html)
+- [先做这 30 分钟](https://aipmandy.github.io/FreeGuard/start.html)
+- [手机与身份](https://aipmandy.github.io/FreeGuard/phone.html)
+- [电脑与远程协助](https://aipmandy.github.io/FreeGuard/desktop.html)
+- [家庭网络与 NAS](https://aipmandy.github.io/FreeGuard/network.html)
+- [网站、域名与服务器](https://aipmandy.github.io/FreeGuard/server.html)
+- [AI、协作与支付](https://aipmandy.github.io/FreeGuard/apps.html)
+- [备份和恢复](https://aipmandy.github.io/FreeGuard/backup.html)
+- [现在怀疑出事了](https://aipmandy.github.io/FreeGuard/emergency.html)
+- [官方入口与使用边界](https://aipmandy.github.io/FreeGuard/tools.html)

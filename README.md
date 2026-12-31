@@ -1,6 +1,6 @@
 # FreeGuard · AI 时代个人与一人公司安全自查保姆级指南
 
-[独立网站](https://aipmandy.github.io/FreeGuard/) · [30 分钟自查](https://aipmandy.github.io/FreeGuard/start.html) · [应急](https://aipmandy.github.io/FreeGuard/emergency.html) · [安全情报](news.md) · [RSS](https://aipmandy.github.io/FreeGuard/feed.xml) · [下载离线包](https://raw.githubusercontent.com/AIPMAndy/FreeGuard/main/FreeGuard.zip)
+[English quick start](https://aipmandy.github.io/FreeGuard/en.html) · [独立网站](https://aipmandy.github.io/FreeGuard/) · [30 分钟自查](https://aipmandy.github.io/FreeGuard/start.html) · [应急](https://aipmandy.github.io/FreeGuard/emergency.html) · [安全情报](news.md) · [RSS](https://aipmandy.github.io/FreeGuard/feed.xml) · [下载离线包](https://raw.githubusercontent.com/AIPMAndy/FreeGuard/main/FreeGuard.zip)
 
 FreeGuard 是独立开源的人工自查指南，含 13 章、四类读者路线和可打印清单。只检查自己拥有或获授权的设备和账号。无需登录或提供密码，勾选进度仅在当前页面显示，不上传或存储。托管方可能保留常规访问日志，外部站点另有各自的隐私政策。
 

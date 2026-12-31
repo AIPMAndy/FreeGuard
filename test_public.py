@@ -71,4 +71,4 @@ class PublicTest(unittest.TestCase):
         for item in ElementTree.parse(ROOT/"feed.xml").findall(".//item"):
             self.assertIn('id="'+item.findtext("link").split("#")[1]+'"', (ROOT/"news.html").read_text())
         self.assertEqual(len(GUIDES),13)
-        self.assertEqual(len(list(ROOT.glob("*.html"))),16)
+        self.assertEqual(len(list(ROOT.glob("*.html"))),17)
